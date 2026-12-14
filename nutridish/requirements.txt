@@ -1,0 +1,6 @@
+gradio
+tensorflow
+pandas
+pillow
+numpy
+matplotlib
